@@ -1,19 +1,3 @@
-# Nanbeige4-3B-Base_blindspots---
-language:
-- en
-- ms
-- zh
-license: mit
-tags:
-- llm-evaluation
-- blind-spots
-- nanbeige
-- reasoning
-- multilingual
-- adversarial
-datasets:
-- Nanbeige/Nanbeige4-3B-Base
----
 # Evaluation of Nanbeige4-3B-Base: Blind Spot Analysis
 
 **Dataset:** ([Mimi222004/Nanbeige4-3B-Base_blindspots](https://huggingface.co/datasets/Mimi222004/Nanbeige4-3B-Base_blindspots))
